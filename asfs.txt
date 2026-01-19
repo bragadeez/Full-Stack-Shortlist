@@ -1,0 +1,39 @@
+feature-request-system/
+│
+├── backend/
+│   ├── src/
+│   │   ├── config/
+│   │   │   └── db.js
+│   │   ├── models/
+│   │   │   ├── User.js
+│   │   │   └── FeatureRequest.js
+│   │   ├── controllers/
+│   │   │   ├── authController.js
+│   │   │   └── featureController.js
+│   │   ├── middleware/
+│   │   │   ├── authMiddleware.js
+│   │   │   └── checkRole.js
+│   │   ├── routes/
+│   │   │   ├── authRoutes.js
+│   │   │   └── featureRoutes.js
+│   │   └── app.js
+│   ├── .env
+│   ├── server.js
+│   └── package.json
+│
+├── frontend/
+│   ├── src/
+│   │   ├── context/
+│   │   │   └── AuthContext.jsx
+│   │   ├── components/
+│   │   │   ├── Login.jsx
+│   │   │   ├── Register.jsx
+│   │   │   ├── SubmitRequest.jsx
+│   │   │   ├── Dashboard.jsx
+│   │   │   └── ProtectedRoute.jsx
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   └── package.json
+│
+└── README.md
+
